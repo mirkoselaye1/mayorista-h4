@@ -1,0 +1,20 @@
+[
+  {
+    "nombre": "Aceite Cocinero",
+    "descripcion": "Ideal para cocinar todos los días.",
+    "precio": 2500,
+    "imagen": "aceitecocinero.png"
+  },
+  {
+    "nombre": "Harina 0000",
+    "descripcion": "Perfecta para panificados y recetas.",
+    "precio": 900,
+    "imagen": "harina0000.png"
+  },
+  {
+    "nombre": "Yerba Amanda",
+    "descripcion": "Yerba tradicional para compartir.",
+    "precio": 1800,
+    "imagen": "yerbaamanda.png"
+  }
+]

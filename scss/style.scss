@@ -1,0 +1,31 @@
+$color-principal: #c62828;
+$color-secundario: #ffffff;
+
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.header {
+  @include flex-center;
+}
+
+nav {
+  ul {
+    li {
+      a {
+        color: $color-secundario;
+      }
+    }
+  }
+}
+
+.boton {
+  padding: 10px;
+  border-radius: 8px;
+}
+
+.boton-secundario {
+  @extend .boton;
+}
